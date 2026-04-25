@@ -1,0 +1,802 @@
+[
+  {
+    "iteration": 1,
+    "round_id": 1,
+    "expected_utility": 0.04237288236618042,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3888,
+    "elapsed_seconds": 0.004834899678826332
+  },
+  {
+    "iteration": 1,
+    "round_id": 0,
+    "expected_utility": -0.035185184329748154,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3840,
+    "elapsed_seconds": 0.003908900078386068
+  },
+  {
+    "iteration": 2,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3840,
+    "elapsed_seconds": 0.0034570000134408474
+  },
+  {
+    "iteration": 2,
+    "round_id": 0,
+    "expected_utility": -0.0070706931874156,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3840,
+    "elapsed_seconds": 0.003827500157058239
+  },
+  {
+    "iteration": 3,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003448499832302332
+  },
+  {
+    "iteration": 3,
+    "round_id": 0,
+    "expected_utility": 0.0028773630037903786,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003900699783116579
+  },
+  {
+    "iteration": 4,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003455400001257658
+  },
+  {
+    "iteration": 4,
+    "round_id": 0,
+    "expected_utility": -0.00035702716559171677,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038566002622246742
+  },
+  {
+    "iteration": 5,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034690997563302517
+  },
+  {
+    "iteration": 5,
+    "round_id": 0,
+    "expected_utility": -0.0003204112872481346,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003880999982357025
+  },
+  {
+    "iteration": 6,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034385998733341694
+  },
+  {
+    "iteration": 6,
+    "round_id": 0,
+    "expected_utility": -0.00027675461024045944,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038557997904717922
+  },
+  {
+    "iteration": 7,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034445999190211296
+  },
+  {
+    "iteration": 7,
+    "round_id": 0,
+    "expected_utility": -0.00023979973047971725,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003922899719327688
+  },
+  {
+    "iteration": 8,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034663002006709576
+  },
+  {
+    "iteration": 8,
+    "round_id": 0,
+    "expected_utility": -0.00021019112318754196,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003880599979311228
+  },
+  {
+    "iteration": 9,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034563997760415077
+  },
+  {
+    "iteration": 9,
+    "round_id": 0,
+    "expected_utility": -0.00018654298037290573,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0039759003557264805
+  },
+  {
+    "iteration": 10,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003500299993902445
+  },
+  {
+    "iteration": 10,
+    "round_id": 0,
+    "expected_utility": -0.00016744714230298996,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038791000843048096
+  },
+  {
+    "iteration": 11,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034929998219013214
+  },
+  {
+    "iteration": 11,
+    "round_id": 0,
+    "expected_utility": -0.00015181582421064377,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038295998238027096
+  },
+  {
+    "iteration": 12,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003458500374108553
+  },
+  {
+    "iteration": 12,
+    "round_id": 0,
+    "expected_utility": -0.00013883691281080246,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038487999700009823
+  },
+  {
+    "iteration": 13,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034438003785908222
+  },
+  {
+    "iteration": 13,
+    "round_id": 0,
+    "expected_utility": -0.0001279180869460106,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038800998590886593
+  },
+  {
+    "iteration": 14,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034918999299407005
+  },
+  {
+    "iteration": 14,
+    "round_id": 0,
+    "expected_utility": -0.00011862348765134811,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038707000203430653
+  },
+  {
+    "iteration": 15,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034779999405145645
+  },
+  {
+    "iteration": 15,
+    "round_id": 0,
+    "expected_utility": -0.000110614113509655,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003855400253087282
+  },
+  {
+    "iteration": 16,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034445999190211296
+  },
+  {
+    "iteration": 16,
+    "round_id": 0,
+    "expected_utility": -0.00010366644710302353,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038926000706851482
+  },
+  {
+    "iteration": 17,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003427600022405386
+  },
+  {
+    "iteration": 17,
+    "round_id": 0,
+    "expected_utility": -9.757932275533676e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038638999685645103
+  },
+  {
+    "iteration": 18,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034983004443347454
+  },
+  {
+    "iteration": 18,
+    "round_id": 0,
+    "expected_utility": -9.21962782740593e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.004050800111144781
+  },
+  {
+    "iteration": 19,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034651998430490494
+  },
+  {
+    "iteration": 19,
+    "round_id": 0,
+    "expected_utility": -8.740555495023727e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003843500278890133
+  },
+  {
+    "iteration": 20,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034537999890744686
+  },
+  {
+    "iteration": 20,
+    "round_id": 0,
+    "expected_utility": -8.3128921687603e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038642999716103077
+  },
+  {
+    "iteration": 21,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0034501999616622925
+  },
+  {
+    "iteration": 21,
+    "round_id": 0,
+    "expected_utility": -7.927324622869492e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.0038292999379336834
+  },
+  {
+    "iteration": 22,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003476100042462349
+  },
+  {
+    "iteration": 22,
+    "round_id": 0,
+    "expected_utility": -7.579009979963303e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003868300002068281
+  },
+  {
+    "iteration": 23,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003972699865698814
+  },
+  {
+    "iteration": 23,
+    "round_id": 0,
+    "expected_utility": -7.263105362653732e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003910299856215715
+  },
+  {
+    "iteration": 24,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3904,
+    "elapsed_seconds": 0.003428699914366007
+  },
+  {
+    "iteration": 24,
+    "round_id": 0,
+    "expected_utility": -6.974022835493088e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3928,
+    "elapsed_seconds": 0.003926100209355354
+  },
+  {
+    "iteration": 25,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003467199858278036
+  },
+  {
+    "iteration": 25,
+    "round_id": 0,
+    "expected_utility": -6.709527224302292e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003916699904948473
+  },
+  {
+    "iteration": 26,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034618997015058994
+  },
+  {
+    "iteration": 26,
+    "round_id": 0,
+    "expected_utility": -6.465893238782883e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038377000018954277
+  },
+  {
+    "iteration": 27,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034835003316402435
+  },
+  {
+    "iteration": 27,
+    "round_id": 0,
+    "expected_utility": -6.240885704755783e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.004144200123846531
+  },
+  {
+    "iteration": 28,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034584002569317818
+  },
+  {
+    "iteration": 28,
+    "round_id": 0,
+    "expected_utility": -6.033014506101608e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003840299788862467
+  },
+  {
+    "iteration": 29,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034504998475313187
+  },
+  {
+    "iteration": 29,
+    "round_id": 0,
+    "expected_utility": -5.840044468641281e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038712997920811176
+  },
+  {
+    "iteration": 30,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003446099814027548
+  },
+  {
+    "iteration": 30,
+    "round_id": 0,
+    "expected_utility": -5.660112947225571e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038875997997820377
+  },
+  {
+    "iteration": 31,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034631998278200626
+  },
+  {
+    "iteration": 31,
+    "round_id": 0,
+    "expected_utility": -5.492847412824631e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003853900358080864
+  },
+  {
+    "iteration": 32,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034618000499904156
+  },
+  {
+    "iteration": 32,
+    "round_id": 0,
+    "expected_utility": -5.335640162229538e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038578002713620663
+  },
+  {
+    "iteration": 33,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003450400196015835
+  },
+  {
+    "iteration": 33,
+    "round_id": 0,
+    "expected_utility": -5.188118666410446e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003850600216537714
+  },
+  {
+    "iteration": 34,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034361002035439014
+  },
+  {
+    "iteration": 34,
+    "round_id": 0,
+    "expected_utility": -5.049910396337509e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003882199991494417
+  },
+  {
+    "iteration": 35,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.00342669989913702
+  },
+  {
+    "iteration": 35,
+    "round_id": 0,
+    "expected_utility": -4.919152706861496e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.00382860004901886
+  },
+  {
+    "iteration": 36,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034432001411914825
+  },
+  {
+    "iteration": 36,
+    "round_id": 0,
+    "expected_utility": -4.796963185071945e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038660001009702682
+  },
+  {
+    "iteration": 37,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034815999679267406
+  },
+  {
+    "iteration": 37,
+    "round_id": 0,
+    "expected_utility": -4.681479185819626e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003876699600368738
+  },
+  {
+    "iteration": 38,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003438000101596117
+  },
+  {
+    "iteration": 38,
+    "round_id": 0,
+    "expected_utility": -4.5715831220149994e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038465000689029694
+  },
+  {
+    "iteration": 39,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034779999405145645
+  },
+  {
+    "iteration": 39,
+    "round_id": 0,
+    "expected_utility": -4.468020051717758e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038594999350607395
+  },
+  {
+    "iteration": 40,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034676999785006046
+  },
+  {
+    "iteration": 40,
+    "round_id": 0,
+    "expected_utility": -4.3692998588085175e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038434998132288456
+  },
+  {
+    "iteration": 41,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0036002998240292072
+  },
+  {
+    "iteration": 41,
+    "round_id": 0,
+    "expected_utility": -4.275422543287277e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003882099874317646
+  },
+  {
+    "iteration": 42,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003466800320893526
+  },
+  {
+    "iteration": 42,
+    "round_id": 0,
+    "expected_utility": -4.186015576124191e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038502002134919167
+  },
+  {
+    "iteration": 43,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034394999966025352
+  },
+  {
+    "iteration": 43,
+    "round_id": 0,
+    "expected_utility": -4.101451486349106e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0039403000846505165
+  },
+  {
+    "iteration": 44,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003463500179350376
+  },
+  {
+    "iteration": 44,
+    "round_id": 0,
+    "expected_utility": -4.01986762881279e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003826399799436331
+  },
+  {
+    "iteration": 45,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0035429000854492188
+  },
+  {
+    "iteration": 45,
+    "round_id": 0,
+    "expected_utility": -3.942754119634628e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.004241200163960457
+  },
+  {
+    "iteration": 46,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.00347659969702363
+  },
+  {
+    "iteration": 46,
+    "round_id": 0,
+    "expected_utility": -3.868620842695236e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038526998832821846
+  },
+  {
+    "iteration": 47,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034231003373861313
+  },
+  {
+    "iteration": 47,
+    "round_id": 0,
+    "expected_utility": -3.79784032702446e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0038179997354745865
+  },
+  {
+    "iteration": 48,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003412799909710884
+  },
+  {
+    "iteration": 48,
+    "round_id": 0,
+    "expected_utility": -3.730040043592453e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003841400146484375
+  },
+  {
+    "iteration": 49,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003445900045335293
+  },
+  {
+    "iteration": 49,
+    "round_id": 0,
+    "expected_utility": -3.665219992399216e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.004305100068449974
+  },
+  {
+    "iteration": 50,
+    "round_id": 1,
+    "expected_utility": 0.11864406615495682,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.0034677996300160885
+  },
+  {
+    "iteration": 50,
+    "round_id": 0,
+    "expected_utility": -3.6026351153850555e-05,
+    "peak_vram_bytes": 0,
+    "peak_host_bytes": 3952,
+    "elapsed_seconds": 0.003871300257742405
+  }
+]

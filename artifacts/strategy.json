@@ -1,0 +1,4783 @@
+{
+  "infosets": [
+    {
+      "infoset_id": 0,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 1,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        4.525628461392317e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 2,
+      "key": [
+        0,
+        0,
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 3,
+      "key": [
+        0,
+        0,
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        4.525628461392317e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 4,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 5,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 6,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 7,
+      "key": [
+        0,
+        0,
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 8,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 9,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 10,
+      "key": [
+        0,
+        0,
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 11,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        4.525628461392317e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 12,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 13,
+      "key": [
+        0,
+        0,
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 14,
+      "key": [
+        0,
+        0,
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.7144051194190979,
+        0.2855948209762573,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 15,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 16,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 17,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        4.525628461392317e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 18,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 19,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.013422377407550812,
+        0.9865776300430298,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 20,
+      "key": [
+        0,
+        0,
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 21,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 22,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        4.525628461392317e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 23,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        4.525628461392317e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 24,
+      "key": [
+        0,
+        0,
+        [
+          3,
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 25,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        4.525628461392317e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 26,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        4.525628461392317e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 27,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 28,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 29,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        4.525628461392317e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 30,
+      "key": [
+        0,
+        0,
+        [
+          1,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        4.525628461392317e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 31,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 32,
+      "key": [
+        0,
+        0,
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 0,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.525628461392317e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 33,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          4
+        ],
+        [
+          1
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.0038843313232064247,
+        0.0038843313232064247,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 34,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          4
+        ],
+        [],
+        3,
+        1
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 35,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          3
+        ],
+        [
+          1
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 36,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 37,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          4
+        ],
+        [],
+        3,
+        1
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 38,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          3
+        ],
+        [],
+        3,
+        1
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        5.912549502730055e-14,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 39,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        1.773762885702579e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 40,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        true
+      ],
+      "action_probs": [
+        1.0,
+        1.182509900546011e-13,
+        1.182509900546011e-13
+      ]
+    },
+    {
+      "infoset_id": 41,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.007768662646412849,
+        0.007768662646412849,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 42,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          4
+        ],
+        [
+          1
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        5.912549502730055e-14,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 43,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        true
+      ],
+      "action_probs": [
+        7.883390527830755e-14,
+        0.00984880793839693,
+        0.9901511669158936
+      ]
+    },
+    {
+      "infoset_id": 44,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          2
+        ],
+        [
+          1
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        0.007768662646412849,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 45,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          2
+        ],
+        [],
+        3,
+        1
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 46,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        5.912549502730055e-14,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 47,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 48,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        5.912549502730055e-14,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 49,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.0038843313232064247,
+        0.0038843313232064247,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 50,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          3
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        0.007768662646412849,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 51,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          3
+        ],
+        [],
+        3,
+        1
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 52,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.182509900546011e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 53,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        5.4726122938886235e-11,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 54,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          3
+        ],
+        [],
+        3,
+        1
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        2.0702569433067586e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 55,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          4
+        ],
+        [
+          3
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        5.912549502730055e-14,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 56,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          4
+        ],
+        [
+          2
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        5.912549502730055e-14,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 57,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.01165298093110323,
+        0.01165298093110323,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 58,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          4
+        ],
+        [
+          3
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 59,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          4
+        ],
+        [
+          2
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 60,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          3
+        ],
+        [
+          3
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        4.407861662475421e-12,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 61,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.5,
+        0.5,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 62,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          2
+        ],
+        [
+          2
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.0038843313232064247,
+        0.0038843313232064247,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 63,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.182509900546011e-13,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 64,
+      "key": [
+        1,
+        1,
+        [
+          3,
+          3
+        ],
+        [
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 65,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          3
+        ],
+        [
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        5.912549502730055e-14,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 66,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          4
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        5.912549502730055e-14,
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 67,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.0038843313232064247,
+        0.0038843313232064247,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 68,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          2
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 69,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        0.007768662646412849,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 70,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        1.182509900546011e-13,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 71,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        0.0038843313232064247,
+        0.0038843313232064247,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 72,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        5.912549502730055e-14,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 73,
+      "key": [
+        1,
+        1,
+        [
+          2,
+          2
+        ],
+        [
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        0.007768662646412849,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 74,
+      "key": [
+        1,
+        1,
+        [
+          1,
+          2
+        ],
+        [
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 0,
+      "depth": 1,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        5.912549502730055e-14,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 75,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 76,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 77,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          3
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 78,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          4
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 79,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 80,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          4
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 81,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          2
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 82,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          4
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 83,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          2
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 84,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          3
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 85,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          1,
+          4
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 86,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          4
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 87,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          3
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 88,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 89,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          2
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 90,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 91,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          2
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 92,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 93,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 94,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          1,
+          3
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 95,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          3
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 96,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 97,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          2
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 98,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          1,
+          2
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 99,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 100,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 101,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        3.0897010752824194e-14,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 102,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          1
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 103,
+      "key": [
+        0,
+        2,
+        [
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 104,
+      "key": [
+        0,
+        2,
+        [
+          1
+        ],
+        [
+          3
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 105,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          2
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 106,
+      "key": [
+        0,
+        2,
+        [
+          1
+        ],
+        [
+          3
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 107,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        3.0897037857878507e-14,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 108,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          3
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 109,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          2,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        true,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        3.0897037857878507e-14,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 110,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 111,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          1
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 112,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          3
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 113,
+      "key": [
+        0,
+        2,
+        [
+          1
+        ],
+        [],
+        0,
+        -1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 114,
+      "key": [
+        0,
+        2,
+        [
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 115,
+      "key": [
+        0,
+        2,
+        [
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 116,
+      "key": [
+        0,
+        2,
+        [
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 117,
+      "key": [
+        0,
+        2,
+        [
+          1
+        ],
+        [
+          2,
+          4
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 118,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 119,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 120,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [],
+        0,
+        -1
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 121,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          2,
+          4
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 122,
+      "key": [
+        0,
+        2,
+        [
+          3
+        ],
+        [
+          3,
+          4
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 123,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 124,
+      "key": [
+        0,
+        2,
+        [
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 125,
+      "key": [
+        0,
+        2,
+        [
+          1
+        ],
+        [
+          2,
+          3,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 126,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          3,
+          3
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 127,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          2,
+          3,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 128,
+      "key": [
+        0,
+        2,
+        [
+          4
+        ],
+        [
+          3,
+          3
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 129,
+      "key": [
+        0,
+        2,
+        [
+          2
+        ],
+        [
+          1,
+          3,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 2,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 130,
+      "key": [
+        1,
+        3,
+        [
+          4
+        ],
+        [
+          1
+        ],
+        4,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 131,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 132,
+      "key": [
+        1,
+        3,
+        [
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 133,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 134,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [],
+        5,
+        1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 135,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [
+          2,
+          4
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 136,
+      "key": [
+        1,
+        3,
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 137,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 138,
+      "key": [
+        1,
+        3,
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 139,
+      "key": [
+        1,
+        3,
+        [
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 140,
+      "key": [
+        1,
+        3,
+        [
+          4
+        ],
+        [
+          1
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 141,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [],
+        -1,
+        1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 142,
+      "key": [
+        1,
+        3,
+        [
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 143,
+      "key": [
+        1,
+        3,
+        [
+          2
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 144,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [],
+        1,
+        1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 145,
+      "key": [
+        1,
+        3,
+        [
+          2
+        ],
+        [
+          1,
+          2,
+          4
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 146,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [],
+        5,
+        2
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 147,
+      "key": [
+        1,
+        3,
+        [
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 148,
+      "key": [
+        1,
+        3,
+        [
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 149,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        -3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 150,
+      "key": [
+        1,
+        3,
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 151,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        3,
+        1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 152,
+      "key": [
+        1,
+        3,
+        [
+          4
+        ],
+        [
+          2,
+          3
+        ],
+        3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 153,
+      "key": [
+        1,
+        3,
+        [
+          4
+        ],
+        [
+          1,
+          2,
+          2
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        0.00024277070770040154,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 154,
+      "key": [
+        1,
+        3,
+        [
+          1
+        ],
+        [],
+        -1,
+        1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 155,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [
+          2,
+          2
+        ],
+        3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 156,
+      "key": [
+        1,
+        3,
+        [
+          3
+        ],
+        [
+          1,
+          3
+        ],
+        3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        0.00012138535385020077,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 157,
+      "key": [
+        1,
+        3,
+        [
+          1
+        ],
+        [],
+        1,
+        1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 158,
+      "key": [
+        1,
+        3,
+        [
+          1
+        ],
+        [],
+        5,
+        2
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 159,
+      "key": [
+        1,
+        3,
+        [
+          4
+        ],
+        [
+          1
+        ],
+        0,
+        -1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 160,
+      "key": [
+        1,
+        3,
+        [
+          1
+        ],
+        [
+          4
+        ],
+        4,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 161,
+      "key": [
+        1,
+        3,
+        [
+          1
+        ],
+        [
+          4
+        ],
+        0,
+        -1
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 162,
+      "key": [
+        1,
+        3,
+        [
+          1
+        ],
+        [
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 163,
+      "key": [
+        1,
+        3,
+        [
+          4
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 164,
+      "key": [
+        1,
+        3,
+        [
+          4
+        ],
+        [
+          1,
+          3,
+          3
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 165,
+      "key": [
+        1,
+        3,
+        [
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          3,
+          4
+        ],
+        0,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 166,
+      "key": [
+        1,
+        3,
+        [
+          2
+        ],
+        [
+          2,
+          3
+        ],
+        3,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 167,
+      "key": [
+        1,
+        3,
+        [
+          1
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "infoset_id": 168,
+      "key": [
+        1,
+        3,
+        [
+          1
+        ],
+        [
+          3,
+          3,
+          4
+        ],
+        -2,
+        0
+      ],
+      "round_id": 1,
+      "depth": 3,
+      "legal_action_mask": [
+        true,
+        false,
+        false
+      ],
+      "action_probs": [
+        1.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "metadata": {
+    "rounds": 2,
+    "depths": 4
+  }
+}

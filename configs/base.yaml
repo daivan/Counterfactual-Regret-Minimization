@@ -1,0 +1,16 @@
+pasur:
+  deck_values: [1, 2, 2, 3, 3, 4]
+  table_cards: 2
+  hand_size: 2
+  rounds: 2
+  sweep_bonus: 1
+  capture_card_weight: 1
+solver:
+  iterations: 50
+  alpha: 1.5
+  beta: 0.0
+  gamma: 2.0
+  device: cpu
+  seed: 7
+  profile: true
+  checkpoint_every: 25
